@@ -1,0 +1,47 @@
+{
+  "name": "@bitlade/mcp",
+  "version": "0.1.0",
+  "description": "Bitlade Pay MCP server (stdio). Create invoices and get integration guides from Claude, Cursor, etc.",
+  "type": "module",
+  "bin": {
+    "bitlade-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "crypto",
+    "payments",
+    "bitlade",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://docs.bitlade.com/ai-setup",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bitlade/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bitlade/mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^20.0.0"
+  }
+}
