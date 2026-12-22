@@ -45,7 +45,7 @@ const TOOLS = [
         currency: str('Default "USD". Any code from list_currencies: EUR, GBP, TRY, ... or BTC, ETH, USDT'),
         order_id: str("Your own order reference"),
         description: str("Shown on the checkout page"),
-        assets: { type: "array", items: { type: "string" }, description: "Restrict coins (codes from GET /v1/assets), e.g. BTC, ETH, BNB, USDT_ETH, USDC_ETH, USDT_BSC, USDC_BSC, USDC_BASE, USDT_ARB, USDC_POL, POL, AVAX, SOL, USDC_SOL, USDT_SOL, LTC" },
+        assets: { type: "array", items: { type: "string" }, description: "Restrict coins (codes from GET /v1/assets), e.g. BTC, ETH, BNB, USDT_ETH, USDC_ETH, USDT_BSC, USDC_BSC, USDC_BASE, USDT_ARB, USDC_POL, POL, SOL, USDC_SOL, USDT_SOL, LTC" },
         customer_email: str("Optional"),
         redirect_url: str("Where to send the customer after payment"),
         cancel_url: str("Where to send the customer if they cancel"),
@@ -121,7 +121,7 @@ async function handle(msg: any): Promise<any | undefined> {
         return ok({
           protocolVersion: PROTOCOL,
           capabilities: { tools: {}, resources: {} },
-          serverInfo: { name: "bitlade-pay", version: "0.1.0" },
+          serverInfo: { name: "bitlade-pay", version: "0.2.1" },
           instructions: "Bitlade Pay: call get_integration_guide to integrate crypto payments into a site; use create_invoice etc. to manage invoices.",
         });
       case "ping": return ok({});

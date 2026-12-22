@@ -1,6 +1,6 @@
 {
   "name": "@bitlade/mcp",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "description": "Bitlade Pay MCP server (stdio). Create invoices and get integration guides from Claude, Cursor, etc.",
   "type": "module",
   "bin": {
